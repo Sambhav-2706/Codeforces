@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 22 | 7 |
+| 23 | 8 |
 
 ---
 
@@ -14,8 +14,9 @@
 
 - [brute force](#brute-force) (5)
 - [dp](#dp) (3)
-- [greedy](#greedy) (4)
-- [implementation](#implementation) (21)
+- [greedy](#greedy) (5)
+- [hashing](#hashing) (1)
+- [implementation](#implementation) (22)
 - [math](#math) (4)
 - [sortings](#sortings) (2)
 - [strings](#strings) (4)
@@ -45,9 +46,16 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.java) |
+| 486B | [OR in Matrix](https://codeforces.com/contest/486/problem/B) | 1300 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/486/B%20-%20OR%20in%20Matrix/solution.java) |
 | 514A | [Chewbaсca and Number](https://codeforces.com/contest/514/problem/A) | 1200 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/514/A%20-%20Chewba%D1%81ca%20and%20Number/solution.java) |
 | 702A | [Maximum Increase](https://codeforces.com/contest/702/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/702/A%20-%20Maximum%20Increase/solution.java) |
 | 1368A | [C+=](https://codeforces.com/contest/1368/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1368/A%20-%20C%2B%3D/solution.java) |
+
+### hashing
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 486B | [OR in Matrix](https://codeforces.com/contest/486/problem/B) | 1300 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/486/B%20-%20OR%20in%20Matrix/solution.java) |
 
 ### implementation
 
@@ -62,6 +70,7 @@
 | 282A | [Bit++](https://codeforces.com/contest/282/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/282/A%20-%20Bit%2B%2B/solution.java) |
 | 313B | [Ilya and Queries](https://codeforces.com/contest/313/problem/B) | 1100 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/313/B%20-%20Ilya%20and%20Queries/solution.java) |
 | 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.java) |
+| 486B | [OR in Matrix](https://codeforces.com/contest/486/problem/B) | 1300 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/486/B%20-%20OR%20in%20Matrix/solution.java) |
 | 510A | [Fox And Snake](https://codeforces.com/contest/510/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/510/A%20-%20Fox%20And%20Snake/solution.java) |
 | 514A | [Chewbaсca and Number](https://codeforces.com/contest/514/problem/A) | 1200 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/514/A%20-%20Chewba%D1%81ca%20and%20Number/solution.java) |
 | 546A | [Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/546/A%20-%20Soldier%20and%20Bananas/solution.java) |
