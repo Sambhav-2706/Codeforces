@@ -6,12 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 31 | 11 |
+| 32 | 12 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
+- [Uncategorized](#uncategorized) (1)
 - [bitmasks](#bitmasks) (3)
 - [brute force](#brute-force) (9)
 - [constructive algorithms](#constructive-algorithms) (1)
@@ -25,6 +26,12 @@
 - [strings](#strings) (4)
 
 ---
+
+### Uncategorized
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2295D | [Big Jumps](https://codeforces.com/contest/2295/problem/D) | Unrated | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/2295/D%20-%20Big%20Jumps/solution.java) |
 
 ### bitmasks
 
