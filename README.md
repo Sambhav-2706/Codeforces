@@ -6,15 +6,16 @@
 
 | Total Problems | Topics |
 |---|---|
-| 33 | 12 |
+| 34 | 13 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [Uncategorized](#uncategorized) (1)
+- [binary search](#binary-search) (1)
 - [bitmasks](#bitmasks) (3)
-- [brute force](#brute-force) (9)
+- [brute force](#brute-force) (10)
 - [constructive algorithms](#constructive-algorithms) (1)
 - [dp](#dp) (6)
 - [greedy](#greedy) (7)
@@ -33,6 +34,12 @@
 |---|---------|------------|----------|
 | 2295D | [Big Jumps](https://codeforces.com/contest/2295/problem/D) | Unrated | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/2295/D%20-%20Big%20Jumps/solution.java) |
 
+### binary search
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 371C | [Hamburgers](https://codeforces.com/contest/371/problem/C) | 1600 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/371/C%20-%20Hamburgers/solution.java) |
+
 ### bitmasks
 
 | # | Problem | Difficulty | Solution |
@@ -46,6 +53,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.java) |
+| 371C | [Hamburgers](https://codeforces.com/contest/371/problem/C) | 1600 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/371/C%20-%20Hamburgers/solution.java) |
 | 546A | [Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/546/A%20-%20Soldier%20and%20Bananas/solution.java) |
 | 894A | [QAQ](https://codeforces.com/contest/894/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/894/A%20-%20QAQ/solution.java) |
 | 1006F | [Xor-Paths](https://codeforces.com/contest/1006/problem/F) | 2100 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1006/F%20-%20Xor-Paths/solution.java) |
