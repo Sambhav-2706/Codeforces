@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 35 | 13 |
+| 36 | 13 |
 
 ---
 
@@ -18,10 +18,10 @@
 - [brute force](#brute-force) (10)
 - [constructive algorithms](#constructive-algorithms) (1)
 - [dp](#dp) (6)
-- [greedy](#greedy) (8)
+- [greedy](#greedy) (9)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (26)
-- [math](#math) (9)
+- [math](#math) (10)
 - [meet-in-the-middle](#meet-in-the-middle) (1)
 - [sortings](#sortings) (2)
 - [strings](#strings) (4)
@@ -89,6 +89,7 @@
 | 514A | [Chewbaсca and Number](https://codeforces.com/contest/514/problem/A) | 1200 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/514/A%20-%20Chewba%D1%81ca%20and%20Number/solution.java) |
 | 702A | [Maximum Increase](https://codeforces.com/contest/702/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/702/A%20-%20Maximum%20Increase/solution.java) |
 | 1095C | [Powers Of Two](https://codeforces.com/contest/1095/problem/C) | 1400 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1095/C%20-%20Powers%20Of%20Two/solution.java) |
+| 1181A | [Chunga-Changa](https://codeforces.com/contest/1181/problem/A) | 1000 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1181/A%20-%20Chunga-Changa/solution.java) |
 | 1342A | [Road To Zero](https://codeforces.com/contest/1342/problem/A) | 1000 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1342/A%20-%20Road%20To%20Zero/solution.java) |
 | 1368A | [C+=](https://codeforces.com/contest/1368/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1368/A%20-%20C%2B%3D/solution.java) |
 | 1420C1 | [Pokémon Army (easy version)](https://codeforces.com/contest/1420/problem/C1) | 1300 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1420/C1%20-%20Pok%C3%A9mon%20Army%20(easy%20version)/solution.java) |
@@ -137,6 +138,7 @@
 | 185A | [Plant](https://codeforces.com/contest/185/problem/A) | 1300 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/185/A%20-%20Plant/solution.java) |
 | 546A | [Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/546/A%20-%20Soldier%20and%20Bananas/solution.java) |
 | 723A | [The New Year: Meeting Friends](https://codeforces.com/contest/723/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/723/A%20-%20The%20New%20Year%3A%20Meeting%20Friends/solution.java) |
+| 1181A | [Chunga-Changa](https://codeforces.com/contest/1181/problem/A) | 1000 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1181/A%20-%20Chunga-Changa/solution.java) |
 | 1237A | [Balanced Rating Changes](https://codeforces.com/contest/1237/problem/A) | 1000 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1237/A%20-%20Balanced%20Rating%20Changes/solution.java) |
 | 1342A | [Road To Zero](https://codeforces.com/contest/1342/problem/A) | 1000 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1342/A%20-%20Road%20To%20Zero/solution.java) |
 | 1352A | [Sum of Round Numbers](https://codeforces.com/contest/1352/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1352/A%20-%20Sum%20of%20Round%20Numbers/solution.java) |
