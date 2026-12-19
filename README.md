@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 38 | 13 |
+| 41 | 14 |
 
 ---
 
@@ -15,14 +15,15 @@
 - [Uncategorized](#uncategorized) (1)
 - [binary search](#binary-search) (1)
 - [bitmasks](#bitmasks) (4)
-- [brute force](#brute-force) (10)
-- [constructive algorithms](#constructive-algorithms) (1)
-- [dp](#dp) (6)
-- [greedy](#greedy) (9)
+- [brute force](#brute-force) (11)
+- [constructive algorithms](#constructive-algorithms) (2)
+- [dp](#dp) (7)
+- [greedy](#greedy) (10)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (27)
-- [math](#math) (12)
+- [math](#math) (14)
 - [meet-in-the-middle](#meet-in-the-middle) (1)
+- [number theory](#number-theory) (2)
 - [sortings](#sortings) (2)
 - [strings](#strings) (4)
 
@@ -62,6 +63,7 @@
 | 1097A | [Gennady and a Card Game](https://codeforces.com/contest/1097/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1097/A%20-%20Gennady%20and%20a%20Card%20Game/solution.java) |
 | 1097B | [Petr and a Combination Lock](https://codeforces.com/contest/1097/problem/B) | 1200 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1097/B%20-%20Petr%20and%20a%20Combination%20Lock/solution.java) |
 | 1355A | [Sequence with Digits](https://codeforces.com/contest/1355/problem/A) | 1200 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1355/A%20-%20Sequence%20with%20Digits/solution.java) |
+| 1359A | [Berland Poker](https://codeforces.com/contest/1359/problem/A) | 1000 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1359/A%20-%20Berland%20Poker/solution.java) |
 | 1368A | [C+=](https://codeforces.com/contest/1368/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1368/A%20-%20C%2B%3D/solution.java) |
 
 ### constructive algorithms
@@ -69,11 +71,13 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1420C1 | [Pokémon Army (easy version)](https://codeforces.com/contest/1420/problem/C1) | 1300 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1420/C1%20-%20Pok%C3%A9mon%20Army%20(easy%20version)/solution.java) |
+| 1511B | [GCD Length](https://codeforces.com/contest/1511/problem/B) | 1100 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1511/B%20-%20GCD%20Length/solution.java) |
 
 ### dp
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 264B | [Good Sequences](https://codeforces.com/contest/264/problem/B) | 1500 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/264/B%20-%20Good%20Sequences/solution.java) |
 | 313B | [Ilya and Queries](https://codeforces.com/contest/313/problem/B) | 1100 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/313/B%20-%20Ilya%20and%20Queries/solution.java) |
 | 702A | [Maximum Increase](https://codeforces.com/contest/702/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/702/A%20-%20Maximum%20Increase/solution.java) |
 | 894A | [QAQ](https://codeforces.com/contest/894/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/894/A%20-%20QAQ/solution.java) |
@@ -92,6 +96,7 @@
 | 1095C | [Powers Of Two](https://codeforces.com/contest/1095/problem/C) | 1400 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1095/C%20-%20Powers%20Of%20Two/solution.java) |
 | 1181A | [Chunga-Changa](https://codeforces.com/contest/1181/problem/A) | 1000 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1181/A%20-%20Chunga-Changa/solution.java) |
 | 1342A | [Road To Zero](https://codeforces.com/contest/1342/problem/A) | 1000 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1342/A%20-%20Road%20To%20Zero/solution.java) |
+| 1359A | [Berland Poker](https://codeforces.com/contest/1359/problem/A) | 1000 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1359/A%20-%20Berland%20Poker/solution.java) |
 | 1368A | [C+=](https://codeforces.com/contest/1368/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1368/A%20-%20C%2B%3D/solution.java) |
 | 1420C1 | [Pokémon Army (easy version)](https://codeforces.com/contest/1420/problem/C1) | 1300 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1420/C1%20-%20Pok%C3%A9mon%20Army%20(easy%20version)/solution.java) |
 
@@ -145,8 +150,10 @@
 | 1342A | [Road To Zero](https://codeforces.com/contest/1342/problem/A) | 1000 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1342/A%20-%20Road%20To%20Zero/solution.java) |
 | 1352A | [Sum of Round Numbers](https://codeforces.com/contest/1352/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1352/A%20-%20Sum%20of%20Round%20Numbers/solution.java) |
 | 1355A | [Sequence with Digits](https://codeforces.com/contest/1355/problem/A) | 1200 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1355/A%20-%20Sequence%20with%20Digits/solution.java) |
+| 1359A | [Berland Poker](https://codeforces.com/contest/1359/problem/A) | 1000 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1359/A%20-%20Berland%20Poker/solution.java) |
 | 1368A | [C+=](https://codeforces.com/contest/1368/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1368/A%20-%20C%2B%3D/solution.java) |
 | 1426A | [Floor Number](https://codeforces.com/contest/1426/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1426/A%20-%20Floor%20Number/solution.java) |
+| 1511B | [GCD Length](https://codeforces.com/contest/1511/problem/B) | 1100 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1511/B%20-%20GCD%20Length/solution.java) |
 | 1594B | [Special Numbers](https://codeforces.com/contest/1594/problem/B) | 1100 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1594/B%20-%20Special%20Numbers/solution.java) |
 | 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.java) |
 
@@ -155,6 +162,13 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1006F | [Xor-Paths](https://codeforces.com/contest/1006/problem/F) | 2100 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1006/F%20-%20Xor-Paths/solution.java) |
+
+### number theory
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 264B | [Good Sequences](https://codeforces.com/contest/264/problem/B) | 1500 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/264/B%20-%20Good%20Sequences/solution.java) |
+| 1511B | [GCD Length](https://codeforces.com/contest/1511/problem/B) | 1100 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1511/B%20-%20GCD%20Length/solution.java) |
 
 ### sortings
 
