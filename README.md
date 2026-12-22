@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 43 | 16 |
+| 44 | 16 |
 
 ---
 
@@ -19,13 +19,13 @@
 - [constructive algorithms](#constructive-algorithms) (2)
 - [data structures](#data-structures) (1)
 - [dp](#dp) (8)
-- [greedy](#greedy) (10)
+- [greedy](#greedy) (11)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (29)
-- [math](#math) (15)
+- [math](#math) (16)
 - [meet-in-the-middle](#meet-in-the-middle) (1)
 - [number theory](#number-theory) (2)
-- [sortings](#sortings) (2)
+- [sortings](#sortings) (3)
 - [strings](#strings) (4)
 - [two pointers](#two-pointers) (1)
 
@@ -104,6 +104,7 @@
 | 702A | [Maximum Increase](https://codeforces.com/contest/702/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/702/A%20-%20Maximum%20Increase/solution.java) |
 | 1095C | [Powers Of Two](https://codeforces.com/contest/1095/problem/C) | 1400 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1095/C%20-%20Powers%20Of%20Two/solution.java) |
 | 1181A | [Chunga-Changa](https://codeforces.com/contest/1181/problem/A) | 1000 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1181/A%20-%20Chunga-Changa/solution.java) |
+| 1189B | [Number Circle](https://codeforces.com/contest/1189/problem/B) | 1100 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1189/B%20-%20Number%20Circle/solution.java) |
 | 1342A | [Road To Zero](https://codeforces.com/contest/1342/problem/A) | 1000 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1342/A%20-%20Road%20To%20Zero/solution.java) |
 | 1359A | [Berland Poker](https://codeforces.com/contest/1359/problem/A) | 1000 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1359/A%20-%20Berland%20Poker/solution.java) |
 | 1368A | [C+=](https://codeforces.com/contest/1368/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1368/A%20-%20C%2B%3D/solution.java) |
@@ -158,6 +159,7 @@
 | 723A | [The New Year: Meeting Friends](https://codeforces.com/contest/723/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/723/A%20-%20The%20New%20Year%3A%20Meeting%20Friends/solution.java) |
 | 1141A | [Game 23](https://codeforces.com/contest/1141/problem/A) | 1000 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1141/A%20-%20Game%2023/solution.java) |
 | 1181A | [Chunga-Changa](https://codeforces.com/contest/1181/problem/A) | 1000 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1181/A%20-%20Chunga-Changa/solution.java) |
+| 1189B | [Number Circle](https://codeforces.com/contest/1189/problem/B) | 1100 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1189/B%20-%20Number%20Circle/solution.java) |
 | 1237A | [Balanced Rating Changes](https://codeforces.com/contest/1237/problem/A) | 1000 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1237/A%20-%20Balanced%20Rating%20Changes/solution.java) |
 | 1342A | [Road To Zero](https://codeforces.com/contest/1342/problem/A) | 1000 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1342/A%20-%20Road%20To%20Zero/solution.java) |
 | 1352A | [Sum of Round Numbers](https://codeforces.com/contest/1352/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1352/A%20-%20Sum%20of%20Round%20Numbers/solution.java) |
@@ -188,6 +190,7 @@
 |---|---------|------------|----------|
 | 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.java) |
 | 723A | [The New Year: Meeting Friends](https://codeforces.com/contest/723/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/723/A%20-%20The%20New%20Year%3A%20Meeting%20Friends/solution.java) |
+| 1189B | [Number Circle](https://codeforces.com/contest/1189/problem/B) | 1100 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1189/B%20-%20Number%20Circle/solution.java) |
 
 ### strings
 
