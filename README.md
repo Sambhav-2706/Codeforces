@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 45 | 16 |
+| 46 | 16 |
 
 ---
 
@@ -19,14 +19,14 @@
 - [constructive algorithms](#constructive-algorithms) (2)
 - [data structures](#data-structures) (1)
 - [dp](#dp) (8)
-- [greedy](#greedy) (12)
-- [hashing](#hashing) (1)
+- [greedy](#greedy) (13)
+- [hashing](#hashing) (2)
 - [implementation](#implementation) (30)
 - [math](#math) (16)
 - [meet-in-the-middle](#meet-in-the-middle) (1)
 - [number theory](#number-theory) (2)
 - [sortings](#sortings) (3)
-- [strings](#strings) (4)
+- [strings](#strings) (5)
 - [two pointers](#two-pointers) (1)
 
 ---
@@ -105,6 +105,7 @@
 | 514A | [Chewbaсca and Number](https://codeforces.com/contest/514/problem/A) | 1200 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/514/A%20-%20Chewba%D1%81ca%20and%20Number/solution.java) |
 | 702A | [Maximum Increase](https://codeforces.com/contest/702/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/702/A%20-%20Maximum%20Increase/solution.java) |
 | 1095C | [Powers Of Two](https://codeforces.com/contest/1095/problem/C) | 1400 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1095/C%20-%20Powers%20Of%20Two/solution.java) |
+| 1137B | [Camp Schedule](https://codeforces.com/contest/1137/problem/B) | 1600 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1137/B%20-%20Camp%20Schedule/solution.java) |
 | 1181A | [Chunga-Changa](https://codeforces.com/contest/1181/problem/A) | 1000 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1181/A%20-%20Chunga-Changa/solution.java) |
 | 1189B | [Number Circle](https://codeforces.com/contest/1189/problem/B) | 1100 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1189/B%20-%20Number%20Circle/solution.java) |
 | 1342A | [Road To Zero](https://codeforces.com/contest/1342/problem/A) | 1000 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1342/A%20-%20Road%20To%20Zero/solution.java) |
@@ -118,6 +119,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 486B | [OR in Matrix](https://codeforces.com/contest/486/problem/B) | 1300 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/486/B%20-%20OR%20in%20Matrix/solution.java) |
+| 1137B | [Camp Schedule](https://codeforces.com/contest/1137/problem/B) | 1600 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1137/B%20-%20Camp%20Schedule/solution.java) |
 
 ### implementation
 
@@ -204,6 +206,7 @@
 | 281A | [Word Capitalization](https://codeforces.com/contest/281/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/281/A%20-%20Word%20Capitalization/solution.java) |
 | 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.java) |
 | 785A | [Anton and Polyhedrons](https://codeforces.com/contest/785/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/785/A%20-%20Anton%20and%20Polyhedrons/solution.java) |
+| 1137B | [Camp Schedule](https://codeforces.com/contest/1137/problem/B) | 1600 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1137/B%20-%20Camp%20Schedule/solution.java) |
 
 ### two pointers
 
