@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 48 | 20 |
+| 52 | 21 |
 
 ---
 
@@ -14,17 +14,18 @@
 
 - [*special](#special) (1)
 - [Uncategorized](#uncategorized) (1)
-- [binary search](#binary-search) (2)
+- [binary search](#binary-search) (3)
 - [bitmasks](#bitmasks) (5)
-- [brute force](#brute-force) (13)
+- [brute force](#brute-force) (16)
+- [combinatorics](#combinatorics) (1)
 - [constructive algorithms](#constructive-algorithms) (2)
 - [data structures](#data-structures) (1)
 - [dfs and similar](#dfs-and-similar) (1)
-- [dp](#dp) (9)
+- [dp](#dp) (13)
 - [graphs](#graphs) (1)
 - [greedy](#greedy) (13)
 - [hashing](#hashing) (2)
-- [implementation](#implementation) (31)
+- [implementation](#implementation) (32)
 - [math](#math) (16)
 - [meet-in-the-middle](#meet-in-the-middle) (1)
 - [number theory](#number-theory) (2)
@@ -51,6 +52,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 204A | [Little Elephant and Interval](https://codeforces.com/contest/204/problem/A) | 1500 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/204/A%20-%20Little%20Elephant%20and%20Interval/solution.java) |
 | 371C | [Hamburgers](https://codeforces.com/contest/371/problem/C) | 1600 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/371/C%20-%20Hamburgers/solution.java) |
 | 670D1 | [Magic Powder - 1](https://codeforces.com/contest/670/problem/D1) | 1400 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/670/D1%20-%20Magic%20Powder%20-%201/solution.java) |
 
@@ -68,7 +70,10 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 189A | [Cut Ribbon](https://codeforces.com/contest/189/problem/A) | 1300 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/189/A%20-%20Cut%20Ribbon/solution.java) |
 | 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.java) |
+| 327A | [Flipping Game](https://codeforces.com/contest/327/problem/A) | 1200 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/327/A%20-%20Flipping%20Game/solution.java) |
+| 363B | [Fence](https://codeforces.com/contest/363/problem/B) | 1100 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/363/B%20-%20Fence/solution.java) |
 | 371C | [Hamburgers](https://codeforces.com/contest/371/problem/C) | 1600 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/371/C%20-%20Hamburgers/solution.java) |
 | 546A | [Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/546/A%20-%20Soldier%20and%20Bananas/solution.java) |
 | 670D1 | [Magic Powder - 1](https://codeforces.com/contest/670/problem/D1) | 1400 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/670/D1%20-%20Magic%20Powder%20-%201/solution.java) |
@@ -81,6 +86,12 @@
 | 1359A | [Berland Poker](https://codeforces.com/contest/1359/problem/A) | 1000 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1359/A%20-%20Berland%20Poker/solution.java) |
 | 1368A | [C+=](https://codeforces.com/contest/1368/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1368/A%20-%20C%2B%3D/solution.java) |
 | 1494B | [Berland Crossword](https://codeforces.com/contest/1494/problem/B) | 1400 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1494/B%20-%20Berland%20Crossword/solution.java) |
+
+### combinatorics
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 204A | [Little Elephant and Interval](https://codeforces.com/contest/204/problem/A) | 1500 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/204/A%20-%20Little%20Elephant%20and%20Interval/solution.java) |
 
 ### constructive algorithms
 
@@ -105,8 +116,12 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 189A | [Cut Ribbon](https://codeforces.com/contest/189/problem/A) | 1300 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/189/A%20-%20Cut%20Ribbon/solution.java) |
+| 204A | [Little Elephant and Interval](https://codeforces.com/contest/204/problem/A) | 1500 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/204/A%20-%20Little%20Elephant%20and%20Interval/solution.java) |
 | 264B | [Good Sequences](https://codeforces.com/contest/264/problem/B) | 1500 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/264/B%20-%20Good%20Sequences/solution.java) |
 | 313B | [Ilya and Queries](https://codeforces.com/contest/313/problem/B) | 1100 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/313/B%20-%20Ilya%20and%20Queries/solution.java) |
+| 327A | [Flipping Game](https://codeforces.com/contest/327/problem/A) | 1200 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/327/A%20-%20Flipping%20Game/solution.java) |
+| 363B | [Fence](https://codeforces.com/contest/363/problem/B) | 1100 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/363/B%20-%20Fence/solution.java) |
 | 522A | [Reposts](https://codeforces.com/contest/522/problem/A) | 1200 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/522/A%20-%20Reposts/solution.java) |
 | 702A | [Maximum Increase](https://codeforces.com/contest/702/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/702/A%20-%20Maximum%20Increase/solution.java) |
 | 894A | [QAQ](https://codeforces.com/contest/894/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/894/A%20-%20QAQ/solution.java) |
@@ -158,6 +173,7 @@
 | 281A | [Word Capitalization](https://codeforces.com/contest/281/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/281/A%20-%20Word%20Capitalization/solution.java) |
 | 282A | [Bit++](https://codeforces.com/contest/282/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/282/A%20-%20Bit%2B%2B/solution.java) |
 | 313B | [Ilya and Queries](https://codeforces.com/contest/313/problem/B) | 1100 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/313/B%20-%20Ilya%20and%20Queries/solution.java) |
+| 327A | [Flipping Game](https://codeforces.com/contest/327/problem/A) | 1200 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/327/A%20-%20Flipping%20Game/solution.java) |
 | 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.java) |
 | 486B | [OR in Matrix](https://codeforces.com/contest/486/problem/B) | 1300 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/486/B%20-%20OR%20in%20Matrix/solution.java) |
 | 510A | [Fox And Snake](https://codeforces.com/contest/510/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/510/A%20-%20Fox%20And%20Snake/solution.java) |
