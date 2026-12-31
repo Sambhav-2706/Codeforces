@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 52 | 21 |
+| 53 | 21 |
 
 ---
 
@@ -26,7 +26,7 @@
 - [greedy](#greedy) (13)
 - [hashing](#hashing) (2)
 - [implementation](#implementation) (32)
-- [math](#math) (16)
+- [math](#math) (17)
 - [meet-in-the-middle](#meet-in-the-middle) (1)
 - [number theory](#number-theory) (2)
 - [sortings](#sortings) (3)
@@ -214,6 +214,7 @@
 | 1355A | [Sequence with Digits](https://codeforces.com/contest/1355/problem/A) | 1200 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1355/A%20-%20Sequence%20with%20Digits/solution.java) |
 | 1359A | [Berland Poker](https://codeforces.com/contest/1359/problem/A) | 1000 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1359/A%20-%20Berland%20Poker/solution.java) |
 | 1368A | [C+=](https://codeforces.com/contest/1368/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1368/A%20-%20C%2B%3D/solution.java) |
+| 1385A | [Three Pairwise Maximums](https://codeforces.com/contest/1385/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1385/A%20-%20Three%20Pairwise%20Maximums/solution.java) |
 | 1426A | [Floor Number](https://codeforces.com/contest/1426/problem/A) | 800 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1426/A%20-%20Floor%20Number/solution.java) |
 | 1511B | [GCD Length](https://codeforces.com/contest/1511/problem/B) | 1100 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1511/B%20-%20GCD%20Length/solution.java) |
 | 1594B | [Special Numbers](https://codeforces.com/contest/1594/problem/B) | 1100 | [Java 21](https://github.com/Sambhav-2706/Codeforces/blob/HEAD/1594/B%20-%20Special%20Numbers/solution.java) |
